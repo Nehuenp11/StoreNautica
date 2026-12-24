@@ -1,8 +1,8 @@
 app-root {
-  --ink: #172927;
+  --ink: #06235886;
   --muted: #74817d;
   --paper: #f7f8f6;
-  --sea: #1d5e59;
+  --sea: #05223ad7;
   display: block;
   color: var(--ink);
   font-family: "DM Sans", sans-serif;
@@ -955,4 +955,21 @@ app-root *::after {
     scroll-behavior: auto !important;
     transition-duration: .01ms !important;
   }
+}
+
+/* Páginas internas */
+.page { padding-block: 3rem 5rem; min-height: 60vh; }
+.page h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin-bottom: 1.5rem; }
+.page input, .page textarea { width: 100%; max-width: 32rem; padding: .75rem; border: 1px solid #9aaba6; background: #fff; }
+.page form { display: grid; gap: 1rem; justify-items: start; }
+.page label { display: grid; gap: .3rem; width: 100%; max-width: 32rem; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); margin-top: 1.5rem; }
+.card { display: grid; gap: .4rem; padding: 1.25rem; background: #fff; border-top: 4px solid #172927; }
+.photo { display: grid; place-items: center; aspect-ratio: 16/9; max-width: 40rem; background: #dde5e1; }
+.page dl { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1.5rem; margin-block: 1.5rem; }
+.row button { width: 2rem; height: 2rem; border: 1px solid #172927; }
+.main-nav a.on { text-decoration: underline; text-underline-offset: .4em; }
+@media (max-width: 900px) {
+  .site-header { flex-wrap: wrap; height: auto; }
+  .main-nav { display: flex; order: 3; width: 100%; overflow-x: auto; }
 }

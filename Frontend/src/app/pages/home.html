@@ -1,35 +1,4 @@
-<div class="announcement">
-  <span>Prepará tu próxima aventura</span>
-  <span class="announcement-divider" aria-hidden="true"></span>
-  <a href="#contacto">Asesoramiento personalizado <span aria-hidden="true">→</span></a>
-</div>
 
-<header class="site-header">
-  <a class="brand" href="#" aria-label="Store Náutica, inicio">
-    <span class="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 42 42" fill="none">
-        <path d="M5 25.5c4.2 0 4.2-3.5 8.4-3.5s4.2 3.5 8.4 3.5 4.2-3.5 8.4-3.5 4.2 3.5 8.4 3.5" />
-        <path d="M8 31c4.2 0 4.2-3.5 8.4-3.5s4.2 3.5 8.4 3.5 4.2-3.5 8.4-3.5 4.2 3.5 4.8 3.5" />
-        <path d="M21 5v13m0-13 9 13H12L21 5Z" />
-      </svg>
-    </span>
-    <span class="brand-name">store<span>náutica</span></span>
-  </a>
-
-  <nav class="main-nav" aria-label="Navegación principal">
-    <a href="#embarcaciones">Embarcaciones</a>
-    <a href="#motores">Motores</a>
-    <a href="#equipamiento">Equipamiento</a>
-    <a href="#nosotros">Nosotros</a>
-  </nav>
-
-  <a class="header-contact" href="#contacto">
-    Hablemos
-    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
-  </a>
-</header>
-
-<main>
   <section class="hero" aria-label="Destacados">
     @for (slide of slides; track slide.title; let i = $index) {
       <div class="hero-slide" [class.is-active]="activeSlide() === i" [attr.aria-hidden]="activeSlide() !== i">
@@ -39,7 +8,7 @@
           <span class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span>{{ slide.eyebrow }}</span>
           <h1 [innerHTML]="slide.title"></h1>
           <p>{{ slide.description }}</p>
-          <a class="button button-light" [href]="slide.link">
+          <a class="button button-light" [routerLink]="slide.link">
             {{ slide.linkLabel }}
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
           </a>
@@ -76,17 +45,17 @@
     </div>
 
     <div class="category-grid">
-      <a class="category-card category-boat" id="embarcaciones" href="#contacto">
+      <a class="category-card category-boat" routerLink="/embarcaciones">
         <img src="https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=crop&w=1100&q=80" alt="Embarcación lista para navegar" loading="lazy">
         <span class="category-overlay"></span>
         <span class="category-info"><span class="category-index">01 / EMBARCACIONES</span><span class="category-title">Tu lugar<br>en el agua.</span><span class="category-link">Explorar modelos <span aria-hidden="true">↗</span></span></span>
       </a>
-      <a class="category-card category-engine" id="motores" href="#contacto">
+      <a class="category-card category-engine" routerLink="/motores">
         <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80" alt="Navegación a motor" loading="lazy">
         <span class="category-overlay"></span>
         <span class="category-info"><span class="category-index">02 / MOTORES</span><span class="category-title">Potencia que<br>se siente.</span><span class="category-link">Conocer motores <span aria-hidden="true">↗</span></span></span>
       </a>
-      <a class="category-card category-gear" id="equipamiento" href="#contacto">
+      <a class="category-card category-gear" routerLink="/accesorios">
         <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Un día de aventura al aire libre" loading="lazy">
         <span class="category-overlay"></span>
         <span class="category-info"><span class="category-index">03 / EQUIPAMIENTO</span><span class="category-title">Cada detalle<br>cuenta.</span><span class="category-link">Ver accesorios <span aria-hidden="true">↗</span></span></span>
@@ -139,17 +108,3 @@
     </div>
     <span class="banner-wave" aria-hidden="true">≈</span>
   </section>
-</main>
-
-<footer class="site-footer">
-  <a class="brand footer-brand" href="#" aria-label="Store Náutica, volver al inicio">
-    <span class="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 42 42" fill="none"><path d="M5 25.5c4.2 0 4.2-3.5 8.4-3.5s4.2 3.5 8.4 3.5 4.2-3.5 8.4-3.5 4.2 3.5 8.4 3.5M8 31c4.2 0 4.2-3.5 8.4-3.5s4.2 3.5 8.4 3.5 4.2-3.5 8.4-3.5 4.2 3.5 4.8 3.5M21 5v13m0-13 9 13H12L21 5Z" /></svg>
-    </span>
-    <span class="brand-name">store<span>náutica</span></span>
-  </a>
-  <p>Buenos momentos, mejor navegación.</p>
-  <span class="copyright">© 2026 Store Náutica. Todos los derechos reservados.</span>
-</footer>
-
-<router-outlet />

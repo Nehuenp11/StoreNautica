@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink } from '@angular/router';
 
 interface HeroSlide {
   eyebrow: string;
@@ -12,11 +12,11 @@ interface HeroSlide {
 }
 
 @Component({
-  imports: [RouterOutlet],
-  selector: 'app-root',
-  templateUrl: './app.html',
+  imports: [RouterLink],
+  selector: 'app-home',
+  templateUrl: './home.html',
 })
-export class App {
+export class Home {
   protected readonly activeSlide = signal(0);
 
   protected readonly slides: HeroSlide[] = [
@@ -28,7 +28,7 @@ export class App {
       image:
         'https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=crop&w=2200&q=85',
       imageAlt: 'Lancha navegando sobre el agua al atardecer',
-      link: '#embarcaciones',
+      link: '/embarcaciones',
       linkLabel: 'Explorar embarcaciones',
     },
     {
@@ -39,7 +39,7 @@ export class App {
       image:
         'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=2200&q=85',
       imageAlt: 'Experiencia de navegación en aguas abiertas',
-      link: '#motores',
+      link: '/motores',
       linkLabel: 'Ver motores',
     },
     {
@@ -50,7 +50,7 @@ export class App {
       image:
         'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2200&q=85',
       imageAlt: 'Paisaje natural junto al agua',
-      link: '#equipamiento',
+      link: '/accesorios',
       linkLabel: 'Descubrir equipamiento',
     },
   ];

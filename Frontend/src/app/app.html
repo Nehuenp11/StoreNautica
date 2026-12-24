@@ -1,0 +1,48 @@
+<div class="announcement">
+  <span>Prepará tu próxima aventura</span>
+  <span class="announcement-divider" aria-hidden="true"></span>
+  <a routerLink="/contacto">Asesoramiento personalizado <span aria-hidden="true">→</span></a>
+</div>
+
+<header class="site-header">
+  <a class="brand" routerLink="/" aria-label="Store Náutica, inicio">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 42 42" fill="none">
+        <path d="M5 25.5c4.2 0 4.2-3.5 8.4-3.5s4.2 3.5 8.4 3.5 4.2-3.5 8.4-3.5 4.2 3.5 8.4 3.5" />
+        <path d="M8 31c4.2 0 4.2-3.5 8.4-3.5s4.2 3.5 8.4 3.5 4.2-3.5 8.4-3.5 4.2 3.5 4.8 3.5" />
+        <path d="M21 5v13m0-13 9 13H12L21 5Z" />
+      </svg>
+    </span>
+    <span class="brand-name">Claudio Pérez <span>náutica</span></span>
+  </a>
+
+  <nav class="main-nav" aria-label="Navegación principal">
+    <a routerLink="/embarcaciones" routerLinkActive="on">Embarcaciones</a>
+    <a routerLink="/motores" routerLinkActive="on">Motores</a>
+    <a routerLink="/usados" routerLinkActive="on">Usados</a>
+    <a routerLink="/accesorios" routerLinkActive="on">Accesorios</a>
+    <a routerLink="/taller" routerLinkActive="on">Taller</a>
+  </nav>
+
+  <a class="cart-link" routerLink="/carrito">Carrito ({{ cart.count() }})</a>
+  <a class="header-contact" routerLink="/contacto">
+    Hablemos
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
+  </a>
+</header>
+
+<main><router-outlet /></main>
+
+<footer class="site-footer">
+  <a class="brand footer-brand" routerLink="/" aria-label="Claudio Pérez Náutica, volver al inicio">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 42 42" fill="none"><path d="M5 25.5c4.2 0 4.2-3.5 8.4-3.5s4.2 3.5 8.4 3.5 4.2-3.5 8.4-3.5 4.2 3.5 8.4 3.5M8 31c4.2 0 4.2-3.5 8.4-3.5s4.2 3.5 8.4 3.5 4.2-3.5 8.4-3.5 4.2 3.5 4.8 3.5M21 5v13m0-13 9 13H12L21 5Z" /></svg>
+    </span>
+    <span class="brand-name">Claudio Pérez <span>náutica</span></span>
+  </a>
+  <p>Buenos momentos, mejor navegación.</p>
+  <span class="copyright">© 2026 Store Náutica. Todos los derechos reservados.</span>
+  <a class="regret" routerLink="/arrepentimiento">Botón de arrepentimiento</a>
+</footer>
+
+
